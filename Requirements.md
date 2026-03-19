@@ -1,4 +1,5 @@
 # Requirements - Functional
+
 ## 1. User Authentication
 
 Login System
@@ -16,7 +17,7 @@ Role Identification - The system shall identify whether the user is:
 Search Books - The system shall allow users to search by:
 * Title
 * Author
-* Display matching results.
+* Display matching results
 
 View Book Details - The system shall display:
 * Title
@@ -88,3 +89,43 @@ Admins
 Rules
 * Borrowing limit (5)
 * Late penalties
+
+# Requirements - Non-Functional
+
+## 9. Performance
+
+Fast Response
+* Search results should appear within 2 seconds
+
+Efficient Processing
+* Borrow/return operations should be immediate
+
+## 10. Security
+
+Authentication Required
+* Only logged-in users can perform actions
+
+Data Protection
+* User data must not be directly accessible (encapsulation)
+
+## 11. Usability
+
+Simple Interface
+* The system should be easy to use (menu-based or simple UI)
+
+Clear Messages
+* The system should display understandable messages
+
+## 12 Reliability
+
+Data Consistency
+* Book status must always reflect real state
+
+Error Handling - The system must handle:
+* Invalid inputs
+* Failed operations
+
+## 13. Scalability
+
+Scalability / Expansion Options
+* The system should allow adding more features later
