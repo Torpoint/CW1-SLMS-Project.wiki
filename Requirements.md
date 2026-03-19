@@ -129,3 +129,23 @@ Error Handling - The system must handle:
 
 Scalability / Expansion Options
 * The system should allow adding more features later
+
+# Requirements - Constraints
+
+## 14. Object-Oriented Requirement
+
+The system must use:
+* Classes
+* Inheritance
+* Encapsulation
+* Polymorphism
+
+## 15. Programming Language
+Must be implemented in an OO language
+* Python, Java, C#
+
+## 16. GitHub Requirement
+
+Code must be uploaded with:
+* Version history
+* Wiki documentation
