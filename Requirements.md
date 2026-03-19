@@ -1,20 +1,25 @@
-Requirements> 
+# Requirements - Functional
+## 1. User Authentication
 
-***
+Login System
+* The system shall allow users to log in using a unique ID.
+* The system shall validate user credentials.
+* The system shall deny access if credentials are invalid.
 
-Use the provided SLMS Case Study to:
-* Create an Object Oriented System
-* Include at least two classes
-  * Inheritance
-  * Encapsulation
-  * Polymorphism
+Role Identification - The system shall identify whether the user is:
 
-* Users
-  * Members
-  * Librarians
-  * Administrators
+* Member
+* Librarian
+* Administrator
 
-* Constraints
-  * Members can only borrow five books at once
-  * Reservations will expire after three days after booking
-  * 
+## 2. Book Management
+
+Search Books - The system shall allow users to search by:
+* Title
+* Author
+* Display matching results.
+
+View Book Details - The system shall display:
+* Title
+* Author
+* Status (Available / Borrowed / Reserved)
