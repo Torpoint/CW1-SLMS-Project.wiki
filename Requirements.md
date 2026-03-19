@@ -53,3 +53,38 @@ Reservation Tracking
 
 Reservation Expiry
 * The system shall automatically cancel reservations after 3 days
+
+## 6. Notifications
+
+Due Date Alerts
+* The system shall notify users when a due date is near
+
+Overdue Alerts
+* The system shall notify users if a book is overdue
+
+Reservation Alerts
+* The system shall notify users when a reserved book becomes available
+
+## 7. Librarian Functions
+
+Add Book
+* Librarians shall be able to add new books
+
+Update Book
+* Librarians shall be able to edit book details
+
+Remove Book
+* Librarians shall be able to delete books
+
+Handle Requests
+* Librarians shall manage borrowing and reservations
+
+## 8. Administrator Functions
+
+Admins
+* Add members/librarians
+* Remove users
+
+Rules
+* Borrowing limit (5)
+* Late penalties
